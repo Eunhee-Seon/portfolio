@@ -8,12 +8,12 @@
     $("#owner").textContent = P.owner;
     $("#headline").textContent = P.headline;
     $("#intro").textContent = P.intro;
-    const slots = Array.from({ length: 9 }, (_, i) => P.cards.find(c => c.week === i + 1));
+    const slots = Array.from({ length: 9 }, (_, i) => P.cards.find(c => c.week === i + 1)).concat(P.cards.filter(c => c.extra)); // 주차 밖에서 더 만든 것은 9주 뒤에 붙인다
     $("#cards").innerHTML = slots.map((c, i) => c ? `
       <article class="card">
-        ${c.img ? `<img src="${esc(c.img)}" alt="${esc(c.title)} 화면" loading="lazy">` : `<div class="noimg">${i + 1}주</div>`}
+        ${c.img ? `<img src="${esc(c.img)}" alt="${esc(c.title)} 화면" loading="lazy">` : `<div class="noimg">${c.extra ? "EXTRA" : `${i + 1}주`}</div>`}
         <div class="body">
-          <div class="wk">${c.week}주</div>
+          <div class="wk${c.extra ? " extra" : ""}">${c.extra ? "EXTRA" : `${c.week}주`}</div>
           <h3>${esc(c.title)}</h3>
           <p class="line">${esc(c.line)}</p>
           <div class="judge"><b>내가 내린 판단</b>${esc(c.judgment)}</div>

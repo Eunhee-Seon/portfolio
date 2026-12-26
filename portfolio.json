@@ -129,6 +129,20 @@
       ],
       "url": "https://nexora-hr-office.vercel.app/",
       "img": "img/w9.png"
+    },
+    {
+      "extra": true,
+      "title": "일의 흐름 · Hiring Lab 2050",
+      "line": "2007년부터의 구인·구직 변화와 직종·지역별 채용을 보고, 2050년까지의 시나리오와 채용팀이 대비할 일로 이어지는 사이트",
+      "judgment": "올해 숫자만 비교하면 지금이 어떤 때인지 알기 어려워서, 2007년부터 어떻게 변해왔는지를 먼저 보여 주었다. 그래프만으로는 그래서 무엇을 해야 하는지가 남지 않는다고 보고, 채용팀이 대비할 일을 이번 달부터 2050년까지 시기별로 정리했다. 2026년 이후 시나리오 숫자는 공식 전망이 아닌 가정이라는 점을 화면에 밝혔다.",
+      "ai": [
+        "Claude Code",
+        "Gemini API",
+        "GitHub",
+        "Vercel"
+      ],
+      "url": "https://hiring-lab-2050.vercel.app/",
+      "img": "img/extra1.png"
     }
   ],
   "proposal": null
